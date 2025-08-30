@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Outline Color Changer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .content {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            margin-top: 2rem;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+        }
+        
+        h2 {
+            color: #444;
+            margin: 2rem 0 1rem 0;
+            font-size: 1.5rem;
+        }
+        
+        h3 {
+            color: #555;
+            margin: 1.5rem 0 0.5rem 0;
+            font-size: 1.2rem;
+        }
+        
+        p, li {
+            margin-bottom: 0.8rem;
+            color: #666;
+        }
+        
+        ul {
+            margin-left: 2rem;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: white;
+            text-decoration: none;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+        
+        .back-link:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .faq-item {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .faq-item h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .contact-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .contact-card h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-card p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .troubleshooting {
+            background: #e3f2fd;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+        
+        .feature-request {
+            background: #f3e5f5;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 0.25rem 0.5rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-left: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+        
+        <div class="content">
+            <h1>Support Center</h1>
+            <p>Get help with Outline Color Changer. We're here to assist you with any questions or issues.</p>
+            <span class="status-badge">Service Status: All Systems Operational</span>
+
+            <h2>📞 Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>✉️ Email Support</h3>
+                    <p><strong>support@outlinecolorchanger.com</strong></p>
+                    <p>Response time: 24-48 hours</p>
+                    <p>Available: Monday - Friday</p>
+                </div>
+                <div class="contact-card">
+                    <h3>🚨 Technical Issues</h3>
+                    <p><strong>tech@outlinecolorchanger.com</strong></p>
+                    <p>For app crashes and bugs</p>
+                    <p>Include device info and screenshots</p>
+                </div>
+                <div class="contact-card">
+                    <h3>💳 Billing Support</h3>
+                    <p><strong>billing@outlinecolorchanger.com</strong></p>
+                    <p>Credit purchases and refunds</p>
+                    <p>Include transaction ID</p>
+                </div>
+            </div>
+
+            <h2>❓ Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How do credits work?</h3>
+                    <p>Each photo transformation uses 1 credit. Credits never expire and can be purchased in packages from $4.99 to $39.99.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What image formats are supported?</h3>
+                    <p>We support JPG, PNG, and HEIC formats. Images should be under 50MB for best results.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How long does processing take?</h3>
+                    <p>Most images are processed within 30-60 seconds, depending on complexity and server load.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I get a refund for credits?</h3>
+                    <p>Credits are non-refundable, but we'll help with technical issues that prevent usage.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Are my photos stored?</h3>
+                    <p>No, we delete your original photos immediately after processing for privacy protection.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Why did my transformation fail?</h3>
+                    <p>Check your internet connection, ensure image quality is good, and verify you have available credits.</p>
+                </div>
+            </div>
+
+            <div class="troubleshooting">
+                <h2>🔧 Troubleshooting Guide</h2>
+                <h3>App Crashes or Won't Open</h3>
+                <ul>
+                    <li>Force close the app and restart</li>
+                    <li>Restart your device</li>
+                    <li>Update to the latest app version</li>
+                    <li>Check available storage space (need 1GB+ free)</li>
+                    <li>Contact support if issues persist</li>
+                </ul>
+
+                <h3>Photo Upload Issues</h3>
+                <ul>
+                    <li>Check camera and photo library permissions in Settings</li>
+                    <li>Ensure stable internet connection</li>
+                    <li>Try a different photo or reduce image size</li>
+                    <li>Clear app cache and restart</li>
+                </ul>
+
+                <h3>Processing Fails or Takes Too Long</h3>
+                <ul>
+                    <li>Verify you have credits available</li>
+                    <li>Check internet connection stability</li>
+                    <li>Try again during off-peak hours</li>
+                    <li>Ensure photo is clear and well-lit</li>
+                </ul>
+
+                <h3>Credit Purchase Problems</h3>
+                <ul>
+                    <li>Verify payment method in App Store</li>
+                    <li>Restart app after purchase</li>
+                    <li>Check purchase history in App Store</li>
+                    <li>Contact Apple Support for payment issues</li>
+                </ul>
+            </div>
+
+            <h2>📱 System Requirements</h2>
+            <p><strong>Minimum Requirements:</strong></p>
+            <ul>
+                <li>iOS 12.0 or later</li>
+                <li>iPhone 6s or newer</li>
+                <li>1GB available storage</li>
+                <li>Internet connection required</li>
+            </ul>
+            
+            <p><strong>Recommended:</strong></p>
+            <ul>
+                <li>iOS 15.0 or later</li>
+                <li>iPhone 12 or newer</li>
+                <li>2GB available storage</li>
+                <li>Wi-Fi connection for best performance</li>
+            </ul>
+
+            <h2>🔒 Privacy & Security</h2>
+            <p>Your privacy is our priority:</p>
+            <ul>
+                <li>Images are processed securely and deleted immediately</li>
+                <li>No data is shared with third parties</li>
+                <li>All communications are encrypted</li>
+                <li>Read our full <a href="privacy.html">Privacy Policy</a></li>
+            </ul>
+
+            <div class="feature-request">
+                <h2>💡 Feature Requests & Feedback</h2>
+                <p>We love hearing from our users! Send us your ideas and feedback:</p>
+                <ul>
+                    <li><strong>Feature Requests:</strong> feedback@outlinecolorchanger.com</li>
+                    <li><strong>Bug Reports:</strong> Include device model, iOS version, and steps to reproduce</li>
+                    <li><strong>App Store Reviews:</strong> Help others discover the app with honest reviews</li>
+                </ul>
+                
+                <h3>Upcoming Features</h3>
+                <ul>
+                    <li>🎨 Advanced color palette tools</li>
+                    <li>📤 Direct social media sharing</li>
+                    <li>🖼️ Batch processing for multiple photos</li>
+                    <li>🎯 Improved AI accuracy for complex images</li>
+                </ul>
+            </div>
+
+            <h2>📋 Before Contacting Support</h2>
+            <p>To help us assist you quickly, please include:</p>
+            <ul>
+                <li>Device model and iOS version</li>
+                <li>App version (found in Settings > About)</li>
+                <li>Detailed description of the issue</li>
+                <li>Screenshots or screen recordings if applicable</li>
+                <li>Steps to reproduce the problem</li>
+                <li>Transaction ID for billing issues</li>
+            </ul>
+
+            <h2>🌐 Other Resources</h2>
+            <ul>
+                <li><a href="terms.html">Terms of Use</a> - Legal terms and conditions</li>
+                <li><a href="privacy.html">Privacy Policy</a> - How we protect your data</li>
+                <li><a href="index.html">App Homepage</a> - Learn more about features</li>
+                <li><strong>App Store:</strong> Rate and review the app</li>
+            </ul>
+
+            <div style="background: #f8f9fa; padding: 2rem; border-radius: 10px; margin-top: 2rem; text-align: center;">
+                <h3>Still Need Help?</h3>
+                <p>Our support team is ready to help you get the most out of Outline Color Changer.</p>
+                <p><strong>Email:</strong> support@outlinecolorchanger.com</p>
+                <p style="margin-top: 1rem; font-style: italic;">We typically respond within 24-48 hours during business days.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
